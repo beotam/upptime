@@ -6,7 +6,7 @@
     "slug": "beo-tam-main",
     "status": "up",
     "uptime": "97.64%",
-    "uptimeDay": "0.02%",
+    "uptimeDay": "4.43%",
     "uptimeWeek": "84.77%",
     "uptimeMonth": "96.50%",
     "uptimeYear": "97.64%",
@@ -39,7 +39,7 @@
     "timeMonth": 373,
     "timeYear": 370,
     "dailyMinutesDown": {
-      "2026-12-16": 600,
+      "2026-12-16": 663,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
